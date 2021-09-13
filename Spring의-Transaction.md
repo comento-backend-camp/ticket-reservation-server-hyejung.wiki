@@ -217,3 +217,5 @@ timeout 속성을 이용하면 트랜잭션에 제한시간을 지정
 [[Spring] 트랜잭션에 대한 이해와 Spring이 제공하는 Transaction(트랜잭션) 핵심 기술 - (2/3)](https://mangkyu.tistory.com/169)
 
 [[Spring] 트랜잭션에 대한 이해와 Spring이 제공하는 Transaction(트랜잭션) 핵심 기술 - (3/3)](https://mangkyu.tistory.com/170)
+
+[트랜잭션의격리수준](https://nesoy.github.io/articles/2019-05/Database-Transaction-isolation)
