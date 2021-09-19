@@ -5,3 +5,5 @@
 - [동시성 문제](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C)
 - [Redis 란?](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Redis)
 - [Spring Boot 로그설정(logback)](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Spring-Boot-%EB%A1%9C%EA%B7%B8-%EC%84%A4%EC%A0%95-(Logback))
+
+## :bug: 트러블슈팅
