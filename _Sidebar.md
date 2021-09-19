@@ -7,3 +7,4 @@
 - [Spring Boot 로그설정(logback)](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Spring-Boot-%EB%A1%9C%EA%B7%B8-%EC%84%A4%EC%A0%95-(Logback))
 
 ## :bug: 트러블슈팅
+- [[JAVA 에러] java.lang.IllegalStateException: Ambiguous mapping found.](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%5BJAVA-%EC%97%90%EB%9F%AC%5D-java.lang.IllegalStateException:-Ambiguous-mapping-found.)
