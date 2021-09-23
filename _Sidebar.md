@@ -9,7 +9,7 @@
 - [테스트 코드 작성 시 유의사항](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%8B%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
 - [Unit Test에서 AssertThat을 사용](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Unit-Test%EC%97%90%EC%84%9C-AssertThat%EC%9D%84-%EC%82%AC%EC%9A%A9)
 - [Java Optional 바르게 쓰기](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Java-Optional-%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%93%B0%EA%B8%B0)
--[java.util.Optional T 클래스](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/java.util.Optional--T---%ED%81%B4%EB%9E%98%EC%8A%A4)
+- [java.util.Optional T 클래스](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/java.util.Optional--T---%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [@Validation 어노테이션](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/@Validation-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98)
 
 ## :bug: 트러블슈팅
