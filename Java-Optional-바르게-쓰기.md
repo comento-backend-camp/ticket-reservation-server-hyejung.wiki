@@ -1,6 +1,6 @@
 1. `isPresent()-get()` 대신 `orElse()/orElseGet()/orElseThrow()`
 2. `orElse(new ...)` 대신 `orElseGet(() -> new ...)`
-3. **단지 값을 얻을 목적**이라면 `Optional` 대신 `**null` 비교**
+3. **단지 값을 얻을 목적**이라면 `Optional` 대신 **`null` 비교**
 4. `Optional` 대신 **비어있는 컬렉션 반환**
 5. `Optional`을 **필드로 사용 금지**
 6. `Optional`을 생성자나 메서드 **인자로 사용 금지**
