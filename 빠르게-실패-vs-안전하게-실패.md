@@ -6,6 +6,9 @@ java.lang.Exception 클래스의 서브 클래스들은 Error와 달리 애플�
 
 체크예외와 언체크예외로 구분
 
+![gd3](https://user-images.githubusercontent.com/68772751/134470480-c08464be-70a1-4f34-8139-6cdbe3d3875a.png)
+
+
 1. **체크 예외(Check Exception)**
     - RuntimeException 클래스를 상속하지 않은 Exception 클래스들
     - **체크 예외는 예외가 발생할 수 있는 메소드를 사용할 경우 반드시 예외를 처리하는 코드를 함께 작성**해야 함.
