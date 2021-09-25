@@ -22,11 +22,11 @@ implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
 ```java
 	Repository 
 	    |
-CrudRepository 
-			|
-		 ...
-		  |
-JpaRepository 
+      CrudRepository 
+	    |
+	   ...
+	    |
+      JpaRepository 
 ```
 
 `JpaRepository` 인터페이스를 상속받으면 사용할 수 있는 주요 메서드
