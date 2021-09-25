@@ -41,7 +41,7 @@ if(opt.isPresent()) {
 3. orElseThrow() : 저장된 값이 존재하면 그 값을 반환하고, 값이 존재하지 않으면 인수로 전달된 **예외를 발생**
 
 ## Optional 클래스의 메소드
-![gd2](https://user-images.githubusercontent.com/68772751/134470479-14246e2c-937a-495f-9efb-b5a15b48c1f0.JPG)
+![gd](https://user-images.githubusercontent.com/68772751/134470471-2f55b211-8341-4626-8e44-43f94deb4bfe.JPG)
 
 ## 출처
 - [코딩교육 티씨피스쿨](http://tcpschool.com/java/java_stream_optional)
