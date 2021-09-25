@@ -90,7 +90,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 ## asssetXXX → assertThat 으로 사용하기
 
-![gd](https://user-images.githubusercontent.com/68772751/134470471-2f55b211-8341-4626-8e44-43f94deb4bfe.JPG)
+![gd2](https://user-images.githubusercontent.com/68772751/134470479-14246e2c-937a-495f-9efb-b5a15b48c1f0.JPG)
 
 ## 참고
 
