@@ -25,7 +25,26 @@ public ResponseEntity showPerformanceInfo(@Valid @RequestParam(value = "date", r
 `.....
 }
 ```
+## Date 타입을 테스트에 사용하기
+
+1. DataFormat 타입의 객체를 SimpleDateFormat() 생성자로 생성
+    1. 이때 원하는 타입의 형태로 지정 가능
+2. Date 타입의 객체를 선언 후 DataFormat 타입으로 생성한 값을 parse하여 변경함
+
+```java
+@Test
+@DisplayName("[성공] 날짜를 정확하게 입력한 경우")
+public void 공연_날짜_정보_조회() throws ParseException {
+   DateFormat format = new SimpleDateFormat("yyyy-MM-dd");
+   Date startDate = format.parse("2020-06-20");
+
+   List<Performance> result = performanceRepository.findByStartDateGreaterThanEqualOrderByStartDateAsc(startDate);
+
+   assertThat(result.size()).isNotNull();
+}
+```
 
 ## 참고
 
-[@RequestParam Date 타입 받기](https://catsbi.oopy.io/89e257a6-09e8-4d7e-922b-f83039505f39)
+- [@RequestParam Date 타입 받기](https://catsbi.oopy.io/89e257a6-09e8-4d7e-922b-f83039505f39)
+- [[Java] 날짜 포맷 설정(SimpleDateFormat)](https://nowonbun.tistory.com/502)
