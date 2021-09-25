@@ -12,7 +12,7 @@
 - [java.util.Optional T 클래스](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/java.util.Optional--T---%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [@Validation 어노테이션](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/@Validation-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98)
 - [@RequestParam Date 타입 받기](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/@RequestParam-Date-%ED%83%80%EC%9E%85-%EB%B0%9B%EA%B8%B0)
-- [Spring Data JPA 쿼리메소드(https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Spring-Data-JPA---%EC%BF%BC%EB%A6%AC%EB%A9%94%EC%86%8C%EB%93%9C)
+- [Spring Data JPA 쿼리메소드](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Spring-Data-JPA---%EC%BF%BC%EB%A6%AC%EB%A9%94%EC%86%8C%EB%93%9C)
 
 ## :bug: 트러블슈팅
 - [[JAVA 에러] java.lang.IllegalStateException: Ambiguous mapping found.](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%5BJAVA-%EC%97%90%EB%9F%AC%5D-java.lang.IllegalStateException:-Ambiguous-mapping-found.)
