@@ -14,6 +14,7 @@
 - [@RequestParam Date 타입 받기](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/@RequestParam-Date-%ED%83%80%EC%9E%85-%EB%B0%9B%EA%B8%B0)
 - [Spring Data JPA 쿼리메소드](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/Spring-Data-JPA---%EC%BF%BC%EB%A6%AC%EB%A9%94%EC%86%8C%EB%93%9C)
 - [[JUnit5] 기본 테스트 어노테이션](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%5BJUnit5%5D-%EA%B8%B0%EB%B3%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98)
+- [redis 설치 및 redisson을 이용한 분산락 구현](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/redis-%EC%84%A4%EC%B9%98-%EB%B0%8F-redisson%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B6%84%EC%82%B0%EB%9D%BD-%EA%B5%AC%ED%98%84)
 
 ## :bug: 트러블슈팅
 - [[JAVA 에러] java.lang.IllegalStateException: Ambiguous mapping found.](https://github.com/comento-backend-camp/ticket-reservation-server-hyejung/wiki/%5BJAVA-%EC%97%90%EB%9F%AC%5D-java.lang.IllegalStateException:-Ambiguous-mapping-found.)
